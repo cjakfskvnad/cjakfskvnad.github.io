@@ -1,11 +1,14 @@
-# Muze Su — Research portfolio
+# Muze Su — Research homepage
 
-Personal research websites for Muze Su (also published as Alex Su).
+Personal research homepage for Muze Su (also published as Alex Su).
 
-Live site: https://cjakfskvnad.github.io/
+- Homepage: https://cjakfskvnad.github.io/
+- Alternative layouts: https://cjakfskvnad.github.io/designs/
 
-Ten portfolio designs share research interests, a portrait, project demonstrations, and contact details. Featured projects: FTP-2 (coming soon), OSWorld2, and Pixel Reasoner.
+Research interests: Building multimodal intelligence for real-time, closed-loop interaction with the real world.
 
-Static HTML, CSS, and JavaScript. GitHub Pages publishes the root of the main branch. No build step is required.
+Scholar, Gmail, and CV links appear near the name. Experience precedes selected work: FTP-2 (coming soon) and Pixel Reasoner. Only the supplied casual portrait is used as a site photograph.
 
-OSWorld2 video source: https://osworld-v2.xlang.ai/ . Pixel Reasoner video and personal materials were supplied by the site owner. Font licenses are included in assets/fonts/.
+Static HTML, CSS, and JavaScript. GitHub Pages publishes the root of main. No build step is needed. Respect reduced-motion preferences; project demos have pause controls.
+
+Font licenses are included in assets/fonts/. Personal materials and the Pixel Reasoner demonstration were supplied by the site owner.
