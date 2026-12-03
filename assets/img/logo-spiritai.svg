@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 76" width="180" height="76">
+  <rect x="2" y="2" width="176" height="72" rx="10" fill="#f8fafc" stroke="#dbe2ea" stroke-width="1.5"/>
+  <rect x="14" y="16" width="5" height="44" rx="2.5" fill="#1e293b"/>
+  <text x="30" y="37" font-family="Cambria, Georgia, serif" font-size="19.5" font-weight="700" fill="#1e293b">Spirit AI</text>
+  <text x="30" y="55" font-family="Cambria, Georgia, serif" font-size="10.5" fill="#64748b">Pre-training Team</text>
+</svg>

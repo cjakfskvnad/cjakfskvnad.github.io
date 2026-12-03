@@ -1,0 +1,270 @@
+body,
+td,
+th,
+tr,
+p,
+a,
+li {
+  font-family: Cambria, Georgia, "Times New Roman", Times, serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #222222;
+}
+
+a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+strong {
+  font-family: Cambria, Georgia, "Times New Roman", Times, serif;
+  font-size: 14px;
+}
+
+h2 {
+  margin: 0;
+  font-weight: normal;
+  font-family: Cambria, Georgia, "Times New Roman", Times, serif;
+  font-size: 22px;
+}
+
+ul {
+  margin-top: 8px;
+  padding-left: 20px;
+}
+
+.page-table {
+  width: 100%;
+  max-width: 800px;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: separate;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.intro-table,
+.section-table,
+.publication-table,
+.experience-table,
+.footer-table {
+  width: 100%;
+  border: 0;
+  border-spacing: 0;
+  border-collapse: separate;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.intro-copy {
+  padding: 2.5%;
+  width: 63%;
+  vertical-align: middle;
+}
+
+.intro-photo {
+  padding: 2.5%;
+  width: 37%;
+  max-width: 37%;
+  padding-top: 8%;
+  vertical-align: top;
+}
+
+.name {
+  padding-top: 20px;
+  margin: 0 0 6px;
+  font-family: Cambria, Georgia, "Times New Roman", Times, serif;
+  font-size: 32px;
+  text-align: center;
+}
+
+.alias-note {
+  margin: 0 0 16px;
+  text-align: center;
+  color: #666666;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.links {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.profile-photo {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 22%;
+  border-radius: 15px;
+  display: block;
+}
+
+.section-cell {
+  padding: 16px;
+  width: 100%;
+  vertical-align: middle;
+}
+
+.section-cell p {
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+.publication-table {
+  border-spacing: 0 10px;
+}
+
+.publication-note {
+  margin: 0;
+  padding: 0 16px 8px 16px;
+  color: #666666;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.paper-image-cell {
+  padding: 16px;
+  width: 35%;
+  vertical-align: middle;
+}
+
+.paper-copy-cell {
+  padding: 8px 16px 8px 8px;
+  width: 65%;
+  vertical-align: middle;
+}
+
+.paper-copy-cell p {
+  margin: 8px 0 0;
+}
+
+.paper-image {
+  width: 100%;
+  height: auto;
+  min-height: 110px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+}
+
+.paper-video {
+  display: block;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  min-height: 110px;
+  background: #000000;
+}
+
+.papertitle {
+  font-family: Cambria, Georgia, "Times New Roman", Times, serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.paper-links {
+  display: inline-block;
+  margin-top: 2px;
+}
+
+.experience-table {
+  border-spacing: 0 10px;
+}
+
+.org-cell {
+  padding: 12px 16px;
+  width: 22%;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.org-logo {
+  width: 148px;
+  max-height: 68px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  display: inline-block;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.org-cell a:hover .org-logo {
+  opacity: 0.86;
+  transform: translateY(-1px);
+}
+
+.experience-copy {
+  padding: 8px 16px 8px 8px;
+  width: 78%;
+  vertical-align: middle;
+}
+
+.honors-table {
+  width: 100%;
+  margin: 0 auto;
+  border: 0;
+  border-spacing: 0;
+  padding: 0 16px 16px;
+}
+
+.honors-table p {
+  margin: 7px 0;
+}
+
+.footnote {
+  padding: 16px;
+  color: #777777;
+  font-size: 12px;
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .intro-copy,
+  .intro-photo,
+  .paper-image-cell,
+  .paper-copy-cell,
+  .org-cell,
+  .experience-copy {
+    display: block;
+    width: auto;
+    max-width: none;
+  }
+
+  .intro-photo {
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .profile-photo {
+    width: 210px;
+    margin: 0 auto;
+  }
+
+  .paper-image {
+    width: 100%;
+    height: auto;
+    max-height: 240px;
+  }
+
+  .org-cell {
+    text-align: left;
+    padding-bottom: 4px;
+  }
+
+  .experience-copy,
+  .paper-copy-cell {
+    padding: 0 16px 12px;
+  }
+}

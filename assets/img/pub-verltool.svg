@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220">
+  <rect width="320" height="220" rx="14" fill="#fafafa" stroke="#e5e7eb" stroke-width="1.5"/>
+  <!-- Pipeline diagram for VerlTool -->
+  <rect x="24" y="36" width="90" height="46" rx="8" fill="#eff6ff" stroke="#1772d0" stroke-width="1.4"/>
+  <text x="69" y="56" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="12" font-weight="700" fill="#1e3a8a">RL Policy</text>
+  <text x="69" y="71" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="10" fill="#475569">Async Rollout</text>
+
+  <rect x="136" y="36" width="160" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text x="216" y="56" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="12" font-weight="700" fill="#1e293b">Unified Tool Server</text>
+  <text x="216" y="71" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="10" fill="#64748b">Vision · Code · Search · SQL</text>
+
+  <path d="M114 54 L134 54" stroke="#1772d0" stroke-width="1.6" fill="none"/>
+  <polygon points="136,54 130,50 130,58" fill="#1772d0"/>
+  <path d="M136 66 L116 66" stroke="#f09228" stroke-width="1.6" fill="none"/>
+  <polygon points="114,66 120,62 120,70" fill="#f09228"/>
+
+  <!-- Multi-turn trajectory -->
+  <rect x="24" y="102" width="272" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="160" y="122" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="11.5" font-weight="700" fill="#334155">Multi-Turn Agentic RL (ARLT)</text>
+  <g font-family="Cambria, Georgia, serif" font-size="10" fill="#475569">
+    <rect x="38" y="131" width="52" height="16" rx="4" fill="#dbeafe"/><text x="64" y="142" text-anchor="middle">Think</text>
+    <text x="98" y="142" text-anchor="middle">→</text>
+    <rect x="106" y="131" width="52" height="16" rx="4" fill="#ffedd5"/><text x="132" y="142" text-anchor="middle">Tool Call</text>
+    <text x="166" y="142" text-anchor="middle">→</text>
+    <rect x="174" y="131" width="52" height="16" rx="4" fill="#e0f2fe"/><text x="200" y="142" text-anchor="middle">Observe</text>
+    <text x="234" y="142" text-anchor="middle">→</text>
+    <rect x="242" y="131" width="42" height="16" rx="4" fill="#dcfce7"/><text x="263" y="142" text-anchor="middle">Reward</text>
+  </g>
+
+  <text x="160" y="182" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="15.5" font-weight="700" fill="#1e293b">VerlTool</text>
+  <text x="160" y="199" text-anchor="middle" font-family="Cambria, Georgia, serif" font-size="11" fill="#64748b">ICLR 2026 Workshop · 1,000+ GitHub Stars</text>
+</svg>
