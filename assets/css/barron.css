@@ -123,6 +123,33 @@ ul {
   margin-bottom: 0;
 }
 
+.research-interest {
+  margin-top: 10px;
+  padding: 11px 15px;
+  background: #f6f9fd;
+  border-left: 3.5px solid #1772d0;
+  border-radius: 0 6px 6px 0;
+  font-size: 15.5px;
+  line-height: 1.5;
+  color: #111111;
+}
+
+.research-interest-label {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #1772d0;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.research-interest strong {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #111111;
+}
+
 .publication-table {
   border-spacing: 0 10px;
 }
