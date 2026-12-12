@@ -191,11 +191,10 @@ ul {
 }
 
 .org-logo {
-  width: 148px;
+  width: auto;
+  max-width: 148px;
   max-height: 68px;
-  max-width: 100%;
   object-fit: contain;
-  border-radius: 8px;
   display: inline-block;
   transition: opacity 0.15s ease, transform 0.15s ease;
 }
